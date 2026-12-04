@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-03T01:48:35.354599+00:00",
+  "generated_at": "2026-12-04T03:56:35.594848+00:00",
   "verticals": {
     "property": {
-      "total": 1152,
+      "total": 1155,
       "files": {
-        "residential-for-rent.csv.gz": 102,
+        "residential-for-rent.csv.gz": 105,
         "apartments-for-rent.csv.gz": 105,
         "villas-for-rent.csv.gz": 105,
         "townhouses-for-rent.csv.gz": 105,
