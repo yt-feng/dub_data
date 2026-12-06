@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-05T11:32:18.810106+00:00",
+  "generated_at": "2026-12-06T11:27:14.704195+00:00",
   "verticals": {
     "property": {
-      "total": 1115,
+      "total": 1145,
       "files": {
-        "residential-for-rent.csv.gz": 94,
-        "apartments-for-rent.csv.gz": 97,
-        "villas-for-rent.csv.gz": 104,
-        "townhouses-for-rent.csv.gz": 102,
+        "residential-for-rent.csv.gz": 104,
+        "apartments-for-rent.csv.gz": 102,
+        "villas-for-rent.csv.gz": 105,
+        "townhouses-for-rent.csv.gz": 105,
         "rooms-flatmates.csv.gz": 105,
-        "short-term-daily.csv.gz": 104,
-        "commercial-for-rent.csv.gz": 101,
-        "apartments-for-sale.csv.gz": 93,
+        "short-term-daily.csv.gz": 105,
+        "commercial-for-rent.csv.gz": 104,
+        "apartments-for-sale.csv.gz": 102,
         "villas-for-sale.csv.gz": 105,
-        "commercial-for-sale.csv.gz": 105,
-        "land-for-sale.csv.gz": 105
+        "commercial-for-sale.csv.gz": 104,
+        "land-for-sale.csv.gz": 104
       }
     },
     "motors": {
