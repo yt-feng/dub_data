@@ -1,17 +1,17 @@
 {
-  "generated_at": "2027-01-01T10:44:40.263447+00:00",
+  "generated_at": "2027-01-02T09:56:56.401297+00:00",
   "verticals": {
     "property": {
-      "total": 1154,
+      "total": 1152,
       "files": {
         "residential-for-rent.csv.gz": 105,
         "apartments-for-rent.csv.gz": 104,
-        "villas-for-rent.csv.gz": 105,
+        "villas-for-rent.csv.gz": 104,
         "townhouses-for-rent.csv.gz": 105,
         "rooms-flatmates.csv.gz": 105,
         "short-term-daily.csv.gz": 105,
         "commercial-for-rent.csv.gz": 105,
-        "apartments-for-sale.csv.gz": 105,
+        "apartments-for-sale.csv.gz": 104,
         "villas-for-sale.csv.gz": 105,
         "commercial-for-sale.csv.gz": 105,
         "land-for-sale.csv.gz": 105
